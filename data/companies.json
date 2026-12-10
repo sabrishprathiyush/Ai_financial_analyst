@@ -1,0 +1,56 @@
+
+{
+    "companies": 
+    [
+        {
+            "name": "Infosys",
+            "ticker": "INFY",
+            "current_revenue": 162990,
+            "previous_revenue": 153670,
+            "net_profit": 26750,
+            "total_revenue": 162990,
+            "total_liabilities": 52700,
+            "total_assets": 148903,
+            "previous_total_assets": 137814,
+            "dcf": {
+                "free_cash_flow": 33457,
+                "growth_rate": 0.08,
+                "discount_rate": 0.10,
+                "terminal_growth_rate": 0.03
+            },
+            "investment":
+             {
+              "cash": 47549,
+                "total_debt": 0,
+              "shares_outstanding": 414.36,
+              "market_price": 1570.65
+              
+            }
+        },
+        {
+            "name": "TCS",
+            "ticker": "TCS",
+            "current_revenue": 255324,
+            "previous_revenue": 240893,
+            "net_profit": 48797,
+            "total_revenue": 255324,
+            "total_liabilities": 63858,
+            "total_assets": 159629,
+            "previous_total_assets": 146449,
+            "dcf": 
+            {
+                "free_cash_flow": 45047,
+                "growth_rate": 0.07,
+                "discount_rate": 0.10,
+                "terminal_growth_rate": 0.03
+            },
+            "investment":
+             {
+                "cash": 47222,
+                "total_debt": 0,
+                "shares_outstanding": 361.81,
+                "market_price": 3606.15
+            }
+        }
+    ]
+}

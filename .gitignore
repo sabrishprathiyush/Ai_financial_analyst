@@ -1,0 +1,21 @@
+
+# Build output
+build/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Testing/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
